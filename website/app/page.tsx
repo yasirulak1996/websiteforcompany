@@ -232,7 +232,7 @@ export default function Home() {
             <Factory className="h-6 w-6 text-amber-500" />
             <span className="text-xl font-bold text-white">Ranhiru Rice Mills</span>
           </div>
-          <p className="text-sm">© {new Date().getFullYear()} Ranhiru Rice Mills (Pvt) Ltd. All rights reserved.</p>
+          <p className="text-sm">© 2026 Ranhiru Rice Mills (Pvt) Ltd. All rights reserved.</p>
         </div>
       </footer>
     </div>
